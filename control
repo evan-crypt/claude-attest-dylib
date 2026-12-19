@@ -1,0 +1,8 @@
+Package: com.anthropic.claude.lcfix
+Name: ClaudeLCFix
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Stops App Attest from hanging Claude login under LiveContainer
+Author: 3devann-lab
+Maintainer: 3devann-lab
+Section: Tweaks
